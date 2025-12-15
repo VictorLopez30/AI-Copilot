@@ -1,0 +1,30 @@
+# Virtual envs
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.local
+
+# Logs and metrics
+metrics.json
+*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Testing / coverage
+.pytest_cache/
+.coverage*
+
+# Node modules (if any)
+node_modules/
